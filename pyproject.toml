@@ -17,7 +17,7 @@ classifiers = [
 ]
 [dependency-groups]
 dev = [
-    "ruff == 0.15.20",
+    "ruff == 0.17.7",
     "pre-commit",
 ]
 test = [
