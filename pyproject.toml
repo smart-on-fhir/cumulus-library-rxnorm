@@ -19,8 +19,6 @@ classifiers = [
 dev = [
     "ruff == 0.15.20",
     "pre-commit",
-]
-test = [
     "pytest",
     "pytest-cov",
     "responses"
