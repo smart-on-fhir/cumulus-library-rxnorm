@@ -12,7 +12,7 @@ jobs:
       PYTHON_VERSION: "3.11"
 
   test:
-    uses: smart-on-fhir/smart-actions/.github/workflows/unit-testing-template.yaml@mashour/testing
+    uses: smart-on-fhir/smart-actions/.github/workflows/unit-testing-template.yaml@main
     permissions:
       contents: read
       pull-requests: write
